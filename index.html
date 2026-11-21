@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="fmbx engineering consulting — embedded systems, electronics, FPGA and software engineering.">
+  <title>fmbx | Engineering, from concept to implementation</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,600;0,700;1,600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/script.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="#home" aria-label="fmbx home"><img src="images/fmbx-logo.png" alt="FMBX Engineering Solutions — Design, Develop, Integrate"></a>
+    <div class="header-right">
+      <nav class="main-nav" aria-label="Main navigation">
+        <a href="#home" data-i18n="navHome">Home</a>
+        <a href="#about" data-i18n="navAbout">About</a>
+        <a href="#services" data-i18n="navServices">Services</a>
+        <a href="#team" data-i18n="navTeam">Team</a>
+      </nav>
+      <button class="language-toggle" type="button" aria-label="Switch language to German" title="Deutsch">DE</button>
+      <a class="header-cta" href="#contact" data-i18n="navContact">Get in touch</a>
+      <button class="menu-toggle" aria-label="Open navigation" aria-expanded="false"><span></span><span></span><span></span></button>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="home" aria-label="Introduction">
+      <div class="hero-slide is-active" style="--hero-image: url('https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=2200&q=90')"></div>
+      <div class="hero-slide" style="--hero-image: url('https://images.unsplash.com/photo-1581091226825-a6a2a5aee158?auto=format&fit=crop&w=2200&q=90')"></div>
+      <div class="hero-slide" style="--hero-image: url('https://images.unsplash.com/photo-1517077304055-6e89abbf09b0?auto=format&fit=crop&w=2200&q=90')"></div>
+      <div class="hero-shade"></div>
+      <div class="hero-content">
+        <p class="eyebrow" data-i18n="heroEyebrow">Engineering consulting & services</p>
+        <h1 data-i18n-html="heroTitle">From first concept<br>to <em>working systems.</em></h1>
+        <p class="hero-copy" data-i18n="heroCopy">fmbx brings embedded systems to life — combining casing, electronics, FPGA and software into thoughtful, reliable solutions.</p>
+        <div class="hero-actions">
+          <a class="button button-light" href="#services" data-i18n="heroButton">Explore our expertise</a>
+        </div>
+      </div>
+      <div class="slider-controls" aria-label="Hero slideshow controls">
+        <button class="slider-arrow previous" aria-label="Previous slide">←</button>
+        <div class="slider-dots">
+          <button class="slider-dot is-active" aria-label="Show slide 1" aria-pressed="true"></button>
+          <button class="slider-dot" aria-label="Show slide 2" aria-pressed="false"></button>
+          <button class="slider-dot" aria-label="Show slide 3" aria-pressed="false"></button>
+        </div>
+        <button class="slider-arrow next" aria-label="Next slide">→</button>
+      </div>
+      <div class="hero-index"><span id="slide-current">01</span> <span class="index-line"></span> 03</div>
+      <a class="hero-contact" href="#contact"><span data-i18n="heroContact">Get in touch</span><span class="hero-contact-arrow">↗</span></a>
+    </section>
+
+    <section class="intro section-wrap" id="about">
+      <div class="section-kicker" data-i18n="aboutKicker">01 / About fmbx</div>
+      <div class="intro-content">
+        <h2 data-i18n-html="aboutTitle">Engineering the whole picture.<br><em>Down to every detail.</em></h2>
+        <div class="intro-text">
+          <p class="lead" data-i18n="aboutLead">We connect the disciplines that turn an idea into a functioning product.</p>
+          <p data-i18n="aboutText">From the mechanical casing and electronic hardware to FPGA logic and embedded software, fmbx supports development across the complete embedded-systems stack. We combine a practical engineering mindset with close collaboration and a focus on solutions that work in the real world.</p>
+          <a class="underlined-link" href="#team"><span data-i18n="meetTeam">Meet the team</span> <span>↗</span></a>
+        </div>
+      </div>
+    </section>
+
+    <section class="services section-wrap" id="services">
+      <div class="section-heading">
+        <div><div class="section-kicker" data-i18n="servicesKicker">02 / Our expertise</div><h2 data-i18n-html="servicesTitle">From casing to <em>code.</em></h2></div>
+        <p data-i18n="servicesIntro">One engineering partner across the layers of an embedded product. Bring us a challenge, a concept or a project that needs moving forward.</p>
+      </div>
+      <div class="service-grid">
+        <article class="service-card"><span class="service-number">01</span><div class="service-icon">⌂</div><h3 data-i18n="service1Title">Casing & mechanics</h3><p data-i18n="service1Text">Product casing, mechanical integration and design considerations that bring electronics into a practical, robust form.</p><a href="#contact"><span data-i18n="serviceEnquire">Discuss a project</span> <span>↗</span></a></article>
+        <article class="service-card"><span class="service-number">02</span><div class="service-icon">⌁</div><h3 data-i18n="service2Title">Hardware & PCB</h3><p data-i18n="service2Text">Electronic hardware development, circuit design and PCB design — from requirements to a board ready for the next step.</p><a href="#contact"><span data-i18n="serviceEnquire">Discuss a project</span> <span>↗</span></a></article>
+        <article class="service-card"><span class="service-number">03</span><div class="service-icon">⌘</div><h3 data-i18n="service3Title">FPGA & software</h3><p data-i18n="service3Text">FPGA development and embedded software that make the hardware intelligent, responsive and fit for purpose.</p><a href="#contact"><span data-i18n="serviceEnquire">Discuss a project</span> <span>↗</span></a></article>
+      </div>
+    </section>
+
+    <section class="statement">
+      <div class="statement-inner"><p class="eyebrow" data-i18n="statementEyebrow">Integrated engineering</p><h2 data-i18n-html="statementTitle">One idea. Every layer.<br><em>One capable team.</em></h2><a class="button button-outline" href="#contact" data-i18n="statementButton">Start a conversation</a></div>
+    </section>
+
+    <section class="team section-wrap" id="team">
+      <div class="section-kicker" data-i18n="teamKicker">03 / The people behind fmbx</div>
+      <div class="team-heading"><h2 data-i18n-html="teamTitle">Small team.<br><em>Broad expertise.</em></h2><p data-i18n="teamIntro">Get to know the people who bring the engineering together. Replace these placeholders with your names, roles and portraits.</p></div>
+      <div class="team-grid">
+        <article class="team-card"><div class="team-photo"><img src="images/team/team-1.jpg" alt="Portrait of team member one" onerror="this.style.display='none'; this.parentElement.classList.add('photo-placeholder'); this.parentElement.querySelector('.photo-initial').style.display='grid'"><span class="photo-initial">01</span></div><h3>Team Member One</h3><p data-i18n="teamRole1">Engineering / Your role</p></article>
+        <article class="team-card"><div class="team-photo"><img src="images/team/team-2.jpg" alt="Portrait of team member two" onerror="this.style.display='none'; this.parentElement.classList.add('photo-placeholder'); this.parentElement.querySelector('.photo-initial').style.display='grid'"><span class="photo-initial">02</span></div><h3>Team Member Two</h3><p data-i18n="teamRole2">Engineering / Your role</p></article>
+        <article class="team-card"><div class="team-photo"><img src="images/team/team-3.jpg" alt="Portrait of team member three" onerror="this.style.display='none'; this.parentElement.classList.add('photo-placeholder'); this.parentElement.querySelector('.photo-initial').style.display='grid'"><span class="photo-initial">03</span></div><h3>Team Member Three</h3><p data-i18n="teamRole3">Engineering / Your role</p></article>
+      </div>
+    </section>
+
+    <section class="contact section-wrap" id="contact">
+      <div class="section-kicker" data-i18n="contactKicker">04 / Contact</div>
+      <div class="contact-layout">
+        <div><h2 data-i18n-html="contactTitle">Have an engineering<br>challenge in <em>mind?</em></h2><p class="contact-copy" data-i18n="contactCopy">Whether you are at the first idea or deep into development, let's talk about how fmbx can help.</p></div>
+        <div class="contact-details"><span class="detail-label" data-i18n="emailLabel">Email us</span><a class="contact-email" href="mailto:hello@fmbx.de">hello@fmbx.de ↗</a><span class="detail-label" data-i18n="locationLabel">Based in</span><p data-i18n="locationValue">Germany · Working with you wherever you are</p><span class="detail-label" data-i18n="socialLabel">Follow along</span><a href="#" class="social-link">LinkedIn ↗</a></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer"><a class="brand footer-brand" href="#home"><img src="images/fmbx-logo.png" alt="FMBX Engineering Solutions"></a><p>© <span id="year"></span> fmbx. <span data-i18n="rights">All rights reserved.</span></p><a href="#home" class="back-top" data-i18n="backTop">Back to top ↑</a></footer>
+</body>
+</html>
