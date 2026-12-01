@@ -68,7 +68,6 @@ languageButton.addEventListener("click", () => setLanguage(currentLanguage === "
 
 const slides = [...document.querySelectorAll(".hero-slide")];
 const dots = [...document.querySelectorAll(".slider-dot")];
-const currentLabel = document.querySelector("#slide-current");
 const nextButton = document.querySelector(".slider-arrow.next");
 const previousButton = document.querySelector(".slider-arrow.previous");
 let activeSlide = 0;
@@ -81,7 +80,6 @@ function showSlide(index) {
     dot.classList.toggle("is-active", i === activeSlide);
     dot.setAttribute("aria-pressed", String(i === activeSlide));
   });
-  currentLabel.textContent = String(activeSlide + 1).padStart(2, "0");
 }
 function restartSlideshow() {
   clearInterval(slideshowTimer);
