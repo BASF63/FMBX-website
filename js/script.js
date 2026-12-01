@@ -38,7 +38,7 @@ const translations = {
     serviceEnquire:"Projekt besprechen",statementEyebrow:"Integriertes Engineering",statementTitle:"Eine Idee. Jede Ebene.<br><em>Ein starkes Team.</em>",
     statementButton:"Gespräch vereinbaren",teamKicker:"03 / Die Menschen hinter fmbx",teamTitle:"Kleines Team.<br><em>Breites Know-how.</em>",
     teamIntro:"Lernen Sie die Menschen kennen, die unser Engineering zusammenbringen. Ersetzen Sie die Platzhalter durch Namen, Rollen und Porträtfotos.",
-    teamRole1:"Engineering / Ihre Rolle",teamRole2:"Engineering / Ihre Rolle",teamRole3:"Engineering / Ihre Rolle",
+    teamRole1:"Elektrotechnik",teamRole2:"Elektrotechnik",teamRole3:"Mechatronik",
     contactKicker:"04 / Kontakt",contactTitle:"Sie haben eine technische<br>Herausforderung im <em>Kopf?</em>",
     contactCopy:"Ob erste Idee oder laufendes Entwicklungsprojekt – sprechen wir darüber, wie fmbx Sie unterstützen kann.",
     emailLabel:"Schreiben Sie uns",locationLabel:"Standort",locationValue:"Deutschland · Wir arbeiten mit Ihnen, wo immer Sie sind",
