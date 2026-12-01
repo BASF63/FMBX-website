@@ -7,3 +7,4 @@
 # v1.2
 - added changelog
 - team photo now circular and smaller
+- updated logo
