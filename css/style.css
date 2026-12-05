@@ -130,8 +130,14 @@ button {
 }
 
 .hero {
-  min-height: 650px;
-  height: min(76vh, 790px);
+  /* Content sits in normal flow; the bottom padding reserves room for the
+     absolutely positioned slider controls and contact button, so longer
+     texts (e.g. German) push the hero taller instead of overlapping them. */
+  min-height: max(650px, min(76vh, 790px));
+  display: flex;
+  align-items: center;
+  padding: 90px 7.2% 120px 12%;
+  box-sizing: border-box;
   position: relative;
   overflow: hidden;
   color: white;
@@ -163,11 +169,8 @@ button {
 }
 
 .hero-content {
-  position: absolute;
-  left: 12%;
-  top: 50%;
-  transform: translateY(-48%);
-  max-width: 690px;
+  position: relative;
+  max-width: 820px;
   z-index: 2;
 }
 .eyebrow,
@@ -696,12 +699,10 @@ h2 em {
     display: none;
   }
   .hero {
-    min-height: 610px;
-    height: 78vh;
-  }
-  .hero-content {
-    left: 7%;
-    right: 7%;
+    min-height: max(610px, 78vh);
+    padding-left: 7%;
+    padding-right: 7%;
+    padding-bottom: 110px;
   }
   .slider-controls {
     left: 7%;
@@ -792,11 +793,19 @@ h2 em {
   .team-card h3 {
     font-size: 23px;
   }
+  .hero {
+    padding-bottom: 170px;
+  }
+  /* Not enough width for controls and contact button side by side
+     (esp. "Kontakt aufnehmen"), so the button gets its own row above. */
   .hero-contact {
-    bottom: 27px;
+    left: 7%;
+    right: 7%;
+    bottom: 84px;
+    justify-content: space-between;
   }
   .slider-controls {
-    bottom: 32px;
+    bottom: 28px;
   }
   .site-footer {
     align-items: flex-start;
